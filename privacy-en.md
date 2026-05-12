@@ -55,7 +55,7 @@ We share data with the following processors, strictly for app operation:
 
 | Recipient | Purpose | Location |
 |---|---|---|
-| Supabase (hosting + database) | Account, races, real-time positions | EU (AWS Frankfurt) |
+| Supabase (hosting + database) | Account, races, real-time positions | EU (AWS Ireland) |
 | Apple (Sign in with Apple) | Authentication | Worldwide (Apple Inc.) |
 
 **Club Races**: positions you record during a Club Race are visible in real time to other participants of the same race. Solo race data remains private to you.

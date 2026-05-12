@@ -55,7 +55,7 @@ Nous partageons vos données avec les sous-traitants suivants, strictement pour 
 
 | Destinataire | Finalité | Localisation |
 |---|---|---|
-| Supabase (hébergement + base de données) | Compte, courses, positions temps réel | UE (AWS Frankfurt) |
+| Supabase (hébergement + base de données) | Compte, courses, positions temps réel | UE (AWS Irlande) |
 | Apple (Sign in with Apple) | Authentification | Monde (Apple Inc.) |
 
 **Club Races** : les positions que vous enregistrez pendant une Club Race sont visibles en temps réel par les autres participants de la même course. Les courses solo restent privées.
